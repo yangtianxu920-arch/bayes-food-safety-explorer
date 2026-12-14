@@ -3,3 +3,5 @@ __pycache__/
 screenshots/
 slides/
 video/
+*.mp4
+*.MP4
